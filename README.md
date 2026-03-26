@@ -43,7 +43,7 @@ Siga os passos abaixo para configurar e rodar a aplicação em seu ambiente de d
 
 ### Pré-requisitos
 
-* **Python 3.8+**
+* **Python 3.14+**
 * **Git**
 * Uma instância do **MongoDB** (local ou na nuvem, como o MongoDB Atlas).
 
